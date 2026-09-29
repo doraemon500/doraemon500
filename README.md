@@ -1,6 +1,6 @@
-name: Gyutae Park
+Name: Gyutae Park
 
-email: kt8199@sogang.ac.kr
+Email: kt8199@sogang.ac.kr
 
 <!--
 ## 📋 Projects 
