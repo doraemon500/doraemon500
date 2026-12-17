@@ -2,7 +2,14 @@ Name: Gyutae Park
 
 Email: kt8199@sogang.ac.kr
 
+
 <!--
+## 📊 GitHub Stats
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=doraemon500&show_icons=true&theme=default)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=doraemon500&layout=compact&langs_count=6&theme=default)
+
 ## 📋 Projects 
 
 | **프로젝트명**             | **조직**                           | **링크**                                                    |
