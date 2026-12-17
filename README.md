@@ -4,6 +4,13 @@ Email: kt8199@sogang.ac.kr
 
 
 <!--
+
+## 📊 GitHub Stats
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=doraemon500&show_icons=true&include_all_commits=true&hide_rank=true)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=doraemon500&layout=compact&hide=jupyter%20notebook&size_weight=0.5&count_weight=0.5)
+
 ## 📊 GitHub Stats
 
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=doraemon500&show_icons=true&theme=default)
